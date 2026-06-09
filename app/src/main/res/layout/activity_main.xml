@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <!-- Institutional Logo -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="220dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo_uteq"
+        android:contentDescription="Logotipo UTEQ" />
+
+    <!-- Semestre Dropdown Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Semestre"
+        android:textColor="#7A6FBE"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <!-- Semestre Spinner -->
+    <Spinner
+        android:id="@+id/spSemestre"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="4dp"
+        android:background="?android:attr/spinnerStyle" />
+
+    <!-- Materias Dropdown Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Materias"
+        android:textColor="#7A6FBE"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <!-- Materias Spinner -->
+    <Spinner
+        android:id="@+id/spMaterias"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="4dp"
+        android:background="?android:attr/spinnerStyle" />
+
+    <!-- ListView for Alumnos -->
+    <ListView
+        android:id="@+id/lvAlumnos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"
+        android:divider="@null"
+        android:dividerHeight="0dp" />
+
+</LinearLayout>
