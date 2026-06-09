@@ -9,8 +9,11 @@ import io.github.jan.supabase.postgrest.Postgrest
  * Utiliza las credenciales configuradas en BuildConfig a través de local.properties.
  */
 object SupabaseManager {
+    // Sanear la URL eliminando cualquier contrabarra (/) de escape producida por local.properties
+    private val sanitizedUrl = BuildConfig.SUPABASE_URL.replace("\\", "")
+
     val client = createSupabaseClient(
-        supabaseUrl = BuildConfig.SUPABASE_URL,
+        supabaseUrl = sanitizedUrl,
         supabaseKey = BuildConfig.SUPABASE_KEY
     ) {
         install(Postgrest)
